@@ -1,0 +1,105 @@
+record_id,site,indicator,activity,source_document,period,entered_by,verified_by,value_type,value,unit
+W-001,Pune,Water withdrawal,Estate network meter,Meter WM-PU-01,2025-Q1,Facilities,EHS,Actual,9652.4,m3
+W-002,Pune,Water withdrawal,Tanker delivery,Invoice T-Q11 (scanned),2025-Q1,Facilities,,Actual,590.1,m3
+W-003,Pune,Water withdrawal,Tanker delivery,Invoice T-Q12 (scanned),2025-Q1,Facilities,EHS,Actual,265.9,m3
+E-001,Pune,Electricity,Electricity,Meter M-PU-01,2025-Q1,Facilities,Finance,Actual,305256.4,kWh
+E-002,Pune,Electricity,Electricity,Meter M-PU-02,2025-Q1,Facilities,Finance,Actual,323191.0,kWh
+E-003,Pune,Diesel use,Diesel generator,Site fuel register,2025-Q1,Site Admin,Finance,Actual,4876.3,litres
+X-001,Pune,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q1,EHS,EHS Manager,Actual,11.4,tonnes
+H-001,Pune,Grievances logged,Contractor grievance,Grievance log,2025-Q1,HR,Internal Audit,Actual,2.0,count
+T-001,Pune,Safety briefing completion,Safety briefing completion,Training register,2025-Q1,Contractor / HR,,Actual,77.8,%
+S-001,Pune,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q1,Procurement,ESG owner,Actual,38.9,%
+W-004,Pune,Water withdrawal,Estate network meter,Meter WM-PU-01,2025-Q2,Facilities,EHS,Actual,9422.7,m3
+W-005,Pune,Water withdrawal,Tanker delivery,Invoice T-Q21 (scanned),2025-Q2,Facilities,EHS,Actual,1457.7,m3
+W-006,Pune,Water withdrawal,Tanker delivery,Invoice T-Q22 (scanned),2025-Q2,Facilities,,Actual,1543.9,m3
+E-004,Pune,Electricity,Electricity,Meter M-PU-01,2025-Q2,Facilities,Finance,Actual,342124.7,kWh
+E-005,Pune,Electricity,Electricity,Meter M-PU-02,2025-Q2,Facilities,Finance,Estimate,302316.4,kWh
+E-006,Pune,Diesel use,Diesel generator,Site fuel register,2025-Q2,Site Admin,,Actual,4877.4,litres
+X-002,Pune,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q2,EHS,,Actual,11.5,tonnes
+H-002,Pune,Grievances logged,Contractor grievance,Grievance log,2025-Q2,HR,Internal Audit,Actual,5.0,count
+T-002,Pune,Safety briefing completion,Safety briefing completion,Training register,2025-Q2,Contractor / HR,,Actual,81.7,%
+S-002,Pune,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q2,Procurement,ESG owner,Actual,40.2,%
+W-007,Pune,Water withdrawal,Estate network meter,Meter WM-PU-01,2025-Q3,Facilities,EHS,Actual,9167.2,m3
+W-008,Pune,Water withdrawal,Tanker delivery,Invoice T-Q31 (scanned),2025-Q3,Facilities,EHS,Actual,1514.0,m3
+W-009,Pune,Water withdrawal,Tanker delivery,Invoice T-Q32 (scanned),2025-Q3,Facilities,,Actual,1604.6,m3
+E-007,Pune,Electricity,Electricity,Meter M-PU-01,2025-Q3,Facilities,Finance,Actual,311013.7,kWh
+E-008,Pune,Electricity,Electricity,Meter M-PU-02,2025-Q3,Facilities,Finance,Estimate,319469.3,kWh
+E-009,Pune,Diesel use,Diesel generator,Site fuel register,2025-Q3,Site Admin,Finance,Actual,3917.8,litres
+X-003,Pune,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q3,EHS,EHS Manager,Actual,13.2,tonnes
+H-003,Pune,Grievances logged,Contractor grievance,Grievance log,2025-Q3,HR,Internal Audit,Actual,3.0,count
+T-003,Pune,Safety briefing completion,Safety briefing completion,Training register,2025-Q3,Contractor / HR,Quality,Actual,69.6,%
+S-003,Pune,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q3,Procurement,ESG owner,Actual,44.3,%
+W-010,Pune,Water withdrawal,Estate network meter,Meter WM-PU-01,2025-Q4,Facilities,EHS,Actual,9855.6,m3
+W-011,Pune,Water withdrawal,Tanker delivery,Invoice T-Q41 (scanned),2025-Q4,Facilities,,Actual,458.2,m3
+W-012,Pune,Water withdrawal,Tanker delivery,Invoice T-Q42 (scanned),2025-Q4,Facilities,,Actual,603.0,m3
+E-010,Pune,Electricity,Electricity,Meter M-PU-01,2025-Q4,Facilities,Finance,Actual,293000.7,kWh
+E-011,Pune,Electricity,Electricity,Meter M-PU-02,2025-Q4,Facilities,Finance,Estimate,312136.4,kWh
+E-012,Pune,Diesel use,Diesel generator,Site fuel register,2025-Q4,Site Admin,Finance,Actual,4295.1,litres
+X-004,Pune,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q4,EHS,EHS Manager,Actual,13.1,tonnes
+H-004,Pune,Grievances logged,Contractor grievance,Grievance log,2025-Q4,HR,Internal Audit,Actual,2.0,count
+T-004,Pune,Safety briefing completion,Safety briefing completion,Training register,2025-Q4,Contractor / HR,Quality,Estimate,76.2,%
+S-004,Pune,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q4,Procurement,,Actual,47.9,%
+W-013,Chennai,Water withdrawal,Estate network meter,Meter WM-CH-01,2025-Q1,Facilities,EHS,Actual,5095.9,m3
+E-013,Chennai,Electricity,Electricity,Meter M-CH-01,2025-Q1,Facilities,Finance,Actual,174183.9,kWh
+E-014,Chennai,Electricity,Electricity,Meter M-CH-02,2025-Q1,Facilities,Finance,Actual,167007.8,kWh
+E-015,Chennai,Diesel use,Diesel generator,Site fuel register,2025-Q1,Site Admin,Finance,Actual,1832.5,litres
+X-005,Chennai,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q1,EHS,,Actual,6.1,tonnes
+H-005,Chennai,Grievances logged,Contractor grievance,Grievance log,2025-Q1,HR,,Estimate,1.0,count
+T-005,Chennai,Safety briefing completion,Safety briefing completion,Training register,2025-Q1,Contractor / HR,Quality,Actual,91.5,%
+S-005,Chennai,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q1,Procurement,ESG owner,Actual,30.3,%
+W-014,Chennai,Water withdrawal,Estate network meter,Meter WM-CH-01,2025-Q2,Facilities,EHS,Actual,5168.5,m3
+E-016,Chennai,Electricity,Electricity,Meter M-CH-01,2025-Q2,Facilities,Finance,Estimate,177432.5,kWh
+E-017,Chennai,Electricity,Electricity,Meter M-CH-02,2025-Q2,Facilities,Finance,Actual,172461.3,kWh
+E-018,Chennai,Diesel use,Diesel generator,Site fuel register,2025-Q2,Site Admin,,Actual,2333.8,litres
+X-006,Chennai,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q2,EHS,EHS Manager,Actual,8.1,tonnes
+H-006,Chennai,Grievances logged,Contractor grievance,Grievance log,2025-Q2,HR,,Estimate,3.0,count
+T-006,Chennai,Safety briefing completion,Safety briefing completion,Training register,2025-Q2,Contractor / HR,Quality,Actual,83.8,%
+S-006,Chennai,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q2,Procurement,,Actual,38.9,%
+W-015,Chennai,Water withdrawal,Estate network meter,Meter WM-CH-01,2025-Q3,Facilities,EHS,Actual,5598.8,m3
+E-019,Chennai,Electricity,Electricity,Meter M-CH-01,2025-Q3,Facilities,,Actual,182572.2,kWh
+E-020,Chennai,Electricity,Electricity,Meter M-CH-02,2025-Q3,Facilities,Finance,Actual,162855.7,kWh
+E-021,Chennai,Diesel use,Diesel generator,Site fuel register,2025-Q3,Site Admin,,Actual,2519.6,litres
+X-007,Chennai,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q3,EHS,,Actual,5.3,tonnes
+H-007,Chennai,Grievances logged,Contractor grievance,Grievance log,2025-Q3,HR,,Estimate,1.0,count
+T-007,Chennai,Safety briefing completion,Safety briefing completion,Training register,2025-Q3,Contractor / HR,Quality,Estimate,95.0,%
+S-007,Chennai,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q3,Procurement,,Actual,38.0,%
+W-016,Chennai,Water withdrawal,Estate network meter,Meter WM-CH-01,2025-Q4,Facilities,EHS,Actual,4638.7,m3
+E-022,Chennai,Electricity,Electricity,Meter M-CH-01,2025-Q4,Facilities,Finance,Actual,167073.3,kWh
+E-023,Chennai,Electricity,Electricity,Meter M-CH-02,2025-Q4,Facilities,,Actual,179294.3,kWh
+E-024,Chennai,Diesel use,Diesel generator,Site fuel register,2025-Q4,Site Admin,Finance,Estimate,1968.2,litres
+X-008,Chennai,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q4,EHS,,Actual,6.9,tonnes
+H-008,Chennai,Grievances logged,Contractor grievance,Grievance log,2025-Q4,HR,,Estimate,1.0,count
+T-008,Chennai,Safety briefing completion,Safety briefing completion,Training register,2025-Q4,Contractor / HR,,Actual,93.8,%
+S-008,Chennai,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q4,Procurement,ESG owner,Estimate,44.0,%
+W-017,Noida,Water withdrawal,Estate network meter,Meter WM-NO-01,2025-Q1,Facilities,EHS,Actual,1603.4,m3
+E-025,Noida,Electricity,Electricity,Meter M-NO-01,2025-Q1,Facilities,Finance,Estimate,61546.9,kWh
+E-026,Noida,Electricity,Electricity,Meter M-NO-02,2025-Q1,Facilities,Finance,Actual,53362.1,kWh
+E-027,Noida,Diesel use,Diesel generator,Site fuel register,2025-Q1,Site Admin,Finance,Estimate,739.1,litres
+X-009,Noida,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q1,EHS,,Actual,2.2,tonnes
+H-009,Noida,Grievances logged,Contractor grievance,Grievance log,2025-Q1,HR,Internal Audit,Actual,3.0,count
+T-009,Noida,Safety briefing completion,Safety briefing completion,Training register,2025-Q1,Contractor / HR,,Actual,78.6,%
+S-009,Noida,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q1,Procurement,ESG owner,Actual,34.6,%
+W-018,Noida,Water withdrawal,Estate network meter,Meter WM-NO-01,2025-Q2,Facilities,EHS,Actual,1699.3,m3
+E-028,Noida,Electricity,Electricity,Meter M-NO-01,2025-Q2,Facilities,Finance,Actual,56392.3,kWh
+E-029,Noida,Electricity,Electricity,Meter M-NO-02,2025-Q2,Facilities,Finance,Actual,56957.6,kWh
+E-030,Noida,Diesel use,Diesel generator,Site fuel register,2025-Q2,Site Admin,Finance,Estimate,623.8,litres
+X-010,Noida,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q2,EHS,,Actual,3.4,tonnes
+H-010,Noida,Grievances logged,Contractor grievance,Grievance log,2025-Q2,HR,Internal Audit,Actual,3.0,count
+T-010,Noida,Safety briefing completion,Safety briefing completion,Training register,2025-Q2,Contractor / HR,Quality,Estimate,83.1,%
+S-010,Noida,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q2,Procurement,ESG owner,Actual,43.6,%
+W-019,Noida,Water withdrawal,Estate network meter,Meter WM-NO-01,2025-Q3,Facilities,EHS,Actual,1629.5,m3
+E-031,Noida,Electricity,Electricity,Meter M-NO-01,2025-Q3,Facilities,Finance,Actual,55786.2,kWh
+E-032,Noida,Electricity,Electricity,Meter M-NO-02,2025-Q3,Facilities,,Actual,59600.2,kWh
+E-033,Noida,Diesel use,Diesel generator,Site fuel register,2025-Q3,Site Admin,,Actual,534.6,litres
+X-011,Noida,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q3,EHS,EHS Manager,Actual,2.1,tonnes
+H-011,Noida,Grievances logged,Contractor grievance,Grievance log,2025-Q3,HR,Internal Audit,Actual,7.0,count
+T-011,Noida,Safety briefing completion,Safety briefing completion,Training register,2025-Q3,Contractor / HR,,Actual,89.6,%
+S-011,Noida,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q3,Procurement,ESG owner,Estimate,40.1,%
+W-020,Noida,Water withdrawal,Estate network meter,Meter WM-NO-01,2025-Q4,Facilities,EHS,Actual,1680.5,m3
+E-034,Noida,Electricity,Electricity,Meter M-NO-01,2025-Q4,Facilities,Finance,Actual,59411.0,kWh
+E-035,Noida,Electricity,Electricity,Meter M-NO-02,2025-Q4,Facilities,Finance,Actual,55195.6,kWh
+E-036,Noida,Diesel use,Diesel generator,Site fuel register,2025-Q4,Site Admin,,Actual,638.9,litres
+X-012,Noida,Waste awaiting collection,Hazardous residue stored,Waste log / manifest,2025-Q4,EHS,,Actual,2.6,tonnes
+H-012,Noida,Grievances logged,Contractor grievance,Grievance log,2025-Q4,HR,Internal Audit,Actual,6.0,count
+T-012,Noida,Safety briefing completion,Safety briefing completion,Training register,2025-Q4,Contractor / HR,Quality,Actual,80.7,%
+S-012,Noida,Supplier coverage (% spend),Supplier assessment,Scorecard + visit note,2025-Q4,Procurement,ESG owner,Actual,43.6,%
